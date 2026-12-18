@@ -2,11 +2,25 @@
 
 把手绘草图、实验数据和装机渲染图整理成一份可讲解、可追溯的中文科研汇报。这套 Codex 技能源于一次托卡马克电磁学课程调研，适合需要同时讲清公式、装置结构与实验结论的课程展示、组会和答辩。
 
-[下载技能 ZIP](https://github.com/fengju23/lian-research-ppt/releases/download/v1.0.0/lian-research-ppt-v1.0.0.zip) · [查看版本说明](https://github.com/fengju23/lian-research-ppt/releases/tag/v1.0.0) · [阅读技能指令](SKILL.md) · [MIT 许可](LICENSE)
+[下载托卡马克案例 PPTX](https://github.com/fengju23/lian-research-ppt/releases/download/v1.0.0/tokamak-fengju-2026-12-19.pptx) · [下载技能 ZIP](https://github.com/fengju23/lian-research-ppt/releases/download/v1.0.0/lian-research-ppt-v1.0.0.zip) · [查看版本说明](https://github.com/fengju23/lian-research-ppt/releases/tag/v1.0.0) · [阅读技能指令](SKILL.md) · [MIT 许可](LICENSE)
 
 ![工作原理页示例，左侧由回旋运动引出粒子漂移，右侧说明磁场叠加、平衡和反馈](references/principle.png)
 
 上图把回旋半径的推导收在左上角。左下接着说明磁力线闭合后为什么仍有粒子损失，右侧再解释磁场构型与控制办法。一个局部推导由此串起整页的物理问题。
+
+## 完整案例 · 托卡马克磁约束聚变
+
+**风举 · 2026 年 12 月 19 日**　[下载可编辑 PowerPoint](https://github.com/fengju23/lian-research-ppt/releases/download/v1.0.0/tokamak-fengju-2026-12-19.pptx)（14 页，约 29.3 MiB）。直接用 PowerPoint 打开即可，无需安装技能。
+
+| 页码 | 可以参考的做法 |
+| --- | --- |
+| 第 4 页 | 以研究目标、约束难题和装置剖面说明选题意义。 |
+| 第 6 页 | 把单粒子回旋、磁场叠加和反馈控制放在一张图里，展示推导与物理图像的对应关系。 |
+| 第 7、9 页 | 在 Blender 装机图上标出部件，用放电时序、能量去向和局部放大解释运行过程与工程难题。 |
+| 第 11 页 | 按时间排列不同装置的实验结果，并单独标出在建进度与目标。 |
+| 第 12、13 页 | 将 28 条参考文献对应到正文页码与具体结论，完整题录和图源见备注。 |
+
+可分别编辑文字、箭头、页码和引文标注。部分公式与三维渲染为独立图片，可移动或替换。第三方照片及资料保留原署名，未纳入本技能的 MIT 许可。使用案例中的数据时，请按备注查阅原文并确认时效。
 
 ## 快速安装
 
@@ -64,7 +78,7 @@ python -X utf8 scripts/check_pptx.py "我的汇报.pptx"
 
 - 输出中的“复核”是提示。母版页码或刻意重复展示的页面可能触发提示。
 - 脚本不负责生成幻灯片、验证论文真伪或检查视觉遮挡。生成可编辑 PPTX 需要当前环境支持演示文稿制作与导出。检查链接和放映效果时仍需打开原文及演示文件。
-- 图例取自课程汇报，包含模型渲染与 AI 辅助绘制的示意图，仅用于展示版式。公开包不含个人汇报原稿、模型源文件或第三方装置实拍照片。制作新报告时请核实数据、引用和素材使用范围。
+- 图例取自课程汇报，包含模型渲染与 AI 辅助绘制的示意图，仅用于展示版式。技能 ZIP 与案例 PPTX 分开下载，ZIP 不含个人汇报原稿、模型源文件或第三方装置实拍照片。制作新报告时请核实数据、引用和素材使用范围。
 
 ## 许可
 
