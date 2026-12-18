@@ -2,7 +2,7 @@
 
 把手绘草图、实验数据和装机渲染图整理成一份可讲解、可追溯的中文科研汇报。这套 Codex 技能源于一次托卡马克电磁学课程调研，适合需要同时讲清公式、装置结构与实验结论的课程展示、组会和答辩。
 
-[下载托卡马克案例 PPTX](https://github.com/fengju23/lian-research-ppt/releases/download/v1.0.0/tokamak-fengju-2026-12-19.pptx) · [下载技能 ZIP](https://github.com/fengju23/lian-research-ppt/releases/download/v1.0.0/lian-research-ppt-v1.0.0.zip) · [查看版本说明](https://github.com/fengju23/lian-research-ppt/releases/tag/v1.0.0) · [阅读技能指令](SKILL.md) · [MIT 许可](LICENSE)
+[在线预览 PDF](https://github.com/fengju23/lian-research-ppt/blob/main/examples/tokamak-fengju-2026-12-19.pdf) · [下载 PDF](https://github.com/fengju23/lian-research-ppt/raw/refs/heads/main/examples/tokamak-fengju-2026-12-19.pdf) · [下载可编辑 PPTX](https://github.com/fengju23/lian-research-ppt/releases/download/v1.0.0/tokamak-fengju-2026-12-19.pptx) · [下载技能 ZIP](https://github.com/fengju23/lian-research-ppt/releases/download/v1.0.0/lian-research-ppt-v1.0.0.zip) · [查看版本说明](https://github.com/fengju23/lian-research-ppt/releases/tag/v1.0.0) · [阅读技能指令](SKILL.md) · [MIT 许可](LICENSE)
 
 ![工作原理页示例，左侧由回旋运动引出粒子漂移，右侧说明磁场叠加、平衡和反馈](references/principle.png)
 
@@ -10,7 +10,11 @@
 
 ## 完整案例 · 托卡马克磁约束聚变
 
-**风举 · 2026 年 12 月 19 日**　[下载可编辑 PowerPoint](https://github.com/fengju23/lian-research-ppt/releases/download/v1.0.0/tokamak-fengju-2026-12-19.pptx)（14 页，约 29.3 MiB）。直接用 PowerPoint 打开即可，无需安装技能。
+**风举 · 2026 年 12 月 19 日 · 14 页**
+
+[在线预览 PDF](https://github.com/fengju23/lian-research-ppt/blob/main/examples/tokamak-fengju-2026-12-19.pdf) · [下载 PDF（2.0 MiB）](https://github.com/fengju23/lian-research-ppt/raw/refs/heads/main/examples/tokamak-fengju-2026-12-19.pdf) · [下载可编辑 PPTX（29.3 MiB）](https://github.com/fengju23/lian-research-ppt/releases/download/v1.0.0/tokamak-fengju-2026-12-19.pptx)
+
+在 GitHub 上即可逐页预览，无需安装技能。下载 PDF 后，可用章节书签跳转，点击正文上标或文献题名查阅来源。完整题录、图源和演讲备注请查看 PPTX。
 
 | 页码 | 可以参考的做法 |
 | --- | --- |
@@ -78,7 +82,7 @@ python -X utf8 scripts/check_pptx.py "我的汇报.pptx"
 
 - 输出中的“复核”是提示。母版页码或刻意重复展示的页面可能触发提示。
 - 脚本不负责生成幻灯片、验证论文真伪或检查视觉遮挡。生成可编辑 PPTX 需要当前环境支持演示文稿制作与导出。检查链接和放映效果时仍需打开原文及演示文件。
-- 图例取自课程汇报，包含模型渲染与 AI 辅助绘制的示意图，仅用于展示版式。技能 ZIP 与案例 PPTX 分开下载，ZIP 不含个人汇报原稿、模型源文件或第三方装置实拍照片。制作新报告时请核实数据、引用和素材使用范围。
+- 图例取自课程汇报，包含模型渲染与 AI 辅助绘制的示意图，仅用于展示版式。技能 ZIP、案例 PDF 和可编辑 PPTX 分开下载，ZIP 不含个人汇报原稿、模型源文件或第三方装置实拍照片。制作新报告时请核实数据、引用和素材使用范围。
 
 ## 许可
 
