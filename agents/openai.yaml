@@ -1,4 +1,4 @@
 interface:
-  display_name: "理工科科研汇报 PPT"
-  short_description: "读取真实参考图与实测坐标，复现托卡马克汇报的高密度推导、装机标注和局部放大"
-  default_prompt: "请用 $lian-research-ppt 根据我的资料制作一页可编辑的工作原理图解，先读取对应原图、成稿和实测版式。"
+  display_name: "理科科研汇报 PPT"
+  short_description: "多智能体分页面制作和复审，用可编辑几何图形与科学数据图表讲清理科问题"
+  default_prompt: "请用 $lian-research-ppt 根据我的资料制作静态可编辑的理科答辩 PPT，分页面设计图解和数据图，逐页审核后合稿。"
